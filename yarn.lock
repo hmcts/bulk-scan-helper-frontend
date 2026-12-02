@@ -10019,7 +10019,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fsevents@npm:2.3.2, fsevents@npm:^2.3.2, fsevents@npm:~2.3.2":
+"fsevents@npm:^2.3.2, fsevents@npm:~2.3.2":
   version: 2.3.2
   resolution: "fsevents@npm:2.3.2"
   dependencies:
@@ -10029,7 +10029,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fsevents@patch:fsevents@2.3.2#~builtin<compat/fsevents>, fsevents@patch:fsevents@^2.3.2#~builtin<compat/fsevents>, fsevents@patch:fsevents@~2.3.2#~builtin<compat/fsevents>":
+"fsevents@patch:fsevents@^2.3.2#~builtin<compat/fsevents>, fsevents@patch:fsevents@~2.3.2#~builtin<compat/fsevents>":
   version: 2.3.2
   resolution: "fsevents@patch:fsevents@npm%3A2.3.2#~builtin<compat/fsevents>::version=2.3.2&hash=df0bf1"
   dependencies:
@@ -15056,27 +15056,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.55.0":
-  version: 1.55.0
-  resolution: "playwright-core@npm:1.55.0"
+"playwright-core@npm:1.65.2":
+  version: 1.65.2
+  resolution: "playwright-core@npm:1.65.2"
   bin:
     playwright-core: cli.js
-  checksum: 689955388fa1d46cdbc93d4957688d48c0033ccdcb852f97f9f5e8aa6482a928c885cf06b02eb5acde9426aa1222720456127a8f7793792fef3f7bdb159bd8b2
+  checksum: 036ea58c648ced96c54164a20cf7c21f466d8341d84b4160453e9cd38ed1158492c128df6e469eeb428e0f7dc60258c224ecc53538b09cd098f3398f9f26aa25
   languageName: node
   linkType: hard
 
 "playwright@npm:^1.36.2":
-  version: 1.55.0
-  resolution: "playwright@npm:1.55.0"
+  version: 1.65.2
+  resolution: "playwright@npm:1.65.2"
   dependencies:
-    fsevents: 2.3.2
-    playwright-core: 1.55.0
-  dependenciesMeta:
-    fsevents:
-      optional: true
+    playwright-core: 1.65.2
   bin:
     playwright: cli.js
-  checksum: 6165c649a4923651305957d54203ee9f6c80fb5b7d237848c13a98c168c599041eefb6af493f1dbe5e793aa2e24956a1a7205cb1864a64a97f01c7c7189885b7
+  checksum: 4aaa07ab3a2ce3630a67e51987a3b6d59f2a502450e8574207efb9399c70897f8c0152ca83e92dc913a1e43879854b0eb3b53957a4d6f08b97bd10cdc63346a7
   languageName: node
   linkType: hard
 
