@@ -619,7 +619,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["debug", "virtual:ffade2903a4701eb4335a8fa42fa50796f82be3ca5c115da3b817ada5adedc1813f0898772f15874e5d8b4e98346e9b24720d1a1180ea98d64817037afb9b443#npm:4.4.3"],\
             ["gensync", "npm:1.0.0-beta.2"],\
             ["json5", "npm:2.2.3"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -642,7 +642,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/eslint", null],\
             ["eslint", "npm:8.57.1"],\
             ["eslint-visitor-keys", "npm:2.1.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -729,7 +729,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/helper-validator-option", "npm:7.27.1"],\
             ["browserslist", "npm:4.24.2"],\
             ["lru-cache", "npm:5.1.1"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -761,7 +761,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/helper-skip-transparent-expression-wrappers", "npm:7.27.1"],\
             ["@babel/traverse", "npm:7.28.3"],\
             ["@types/babel__core", null],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -781,7 +781,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/helper-skip-transparent-expression-wrappers", "npm:7.27.1"],\
             ["@babel/traverse", "npm:7.27.4"],\
             ["@types/babel__core", null],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -813,7 +813,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/helper-annotate-as-pure", "npm:7.27.3"],\
             ["@types/babel__core", null],\
             ["regexpu-core", "npm:6.2.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -829,7 +829,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/helper-annotate-as-pure", "npm:7.22.5"],\
             ["@types/babel__core", null],\
             ["regexpu-core", "npm:5.3.2"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -3354,7 +3354,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["babel-plugin-polyfill-corejs2", "virtual:a85876ad222b60655fa62fb502958e743dc956664b2c8f4b14f873d472635ab4ed1bd9b85449ae85a4520699390d363e6b48e9cd029a95eedb84dca9b8d144c3#npm:0.4.14"],\
             ["babel-plugin-polyfill-corejs3", "virtual:a85876ad222b60655fa62fb502958e743dc956664b2c8f4b14f873d472635ab4ed1bd9b85449ae85a4520699390d363e6b48e9cd029a95eedb84dca9b8d144c3#npm:0.13.0"],\
             ["babel-plugin-polyfill-regenerator", "virtual:a85876ad222b60655fa62fb502958e743dc956664b2c8f4b14f873d472635ab4ed1bd9b85449ae85a4520699390d363e6b48e9cd029a95eedb84dca9b8d144c3#npm:0.6.5"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -3684,7 +3684,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["babel-plugin-polyfill-corejs3", "virtual:a85876ad222b60655fa62fb502958e743dc956664b2c8f4b14f873d472635ab4ed1bd9b85449ae85a4520699390d363e6b48e9cd029a95eedb84dca9b8d144c3#npm:0.13.0"],\
             ["babel-plugin-polyfill-regenerator", "virtual:a85876ad222b60655fa62fb502958e743dc956664b2c8f4b14f873d472635ab4ed1bd9b85449ae85a4520699390d363e6b48e9cd029a95eedb84dca9b8d144c3#npm:0.6.5"],\
             ["core-js-compat", "npm:3.44.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -5016,7 +5016,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@npmcli-fs-npm-3.1.0-0844a57978-a50a6818de.zip/node_modules/@npmcli/fs/",\
           "packageDependencies": [\
             ["@npmcli/fs", "npm:3.1.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -6575,7 +6575,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["extract-zip", "npm:2.0.1"],\
             ["progress", "npm:2.0.3"],\
             ["proxy-agent", "npm:6.4.0"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["tar-fs", "npm:3.0.5"],\
             ["unbzip2-stream", "npm:1.4.3"],\
             ["yargs", "npm:17.7.2"]\
@@ -6721,7 +6721,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["metro-config", "npm:0.81.5"],\
             ["metro-core", "npm:0.81.5"],\
             ["readline", "npm:1.3.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@react-native-community/cli",\
@@ -7855,7 +7855,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["globby", "npm:11.1.0"],\
             ["is-glob", "npm:4.0.3"],\
             ["minimatch", "npm:9.0.4"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["ts-api-utils", "virtual:8b16d6531fe94ad3c4aa14dbec0ce38b698d7ade32211fb3d0fb3500f4e63c880c223783c76ef040ed02c35f57777e81715582a53cc01893cc3a53bf97be25be#npm:1.3.0"],\
             ["typescript", "patch:typescript@npm%3A5.9.2#~builtin<compat/typescript>::version=5.9.2&hash=5786d5"]\
           ],\
@@ -7878,7 +7878,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["fast-glob", "npm:3.3.2"],\
             ["is-glob", "npm:4.0.3"],\
             ["minimatch", "npm:9.0.4"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["ts-api-utils", "virtual:89f9101ac9055da4fb714dcff4765bbd0d9699ebc20836155087a75a1d251e380791637995d64318d02a7c7287ea1782a7ed096dd7bb34e49acde3fcb176f464#npm:2.1.0"],\
             ["typescript", null]\
           ],\
@@ -7899,7 +7899,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["globby", "npm:11.1.0"],\
             ["is-glob", "npm:4.0.3"],\
             ["minimatch", "npm:9.0.4"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["ts-api-utils", "virtual:419fe7b9b993fb188ec98f30515868e2f9f8d220afb7d67d97d77823b5d8e478bd058bfbb397ffb95875f41fc03dbcaa13236f29e36e48905cf18faf2b74d2b4#npm:1.3.0"],\
             ["typescript", null]\
           ],\
@@ -9318,7 +9318,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/core", "npm:7.28.4"],\
             ["@babel/helper-define-polyfill-provider", "virtual:482717b70b0f1f4434f993dd2d32fd1be07c774003b137c5e5fe924443532b5ec817b68f87af5a85ce69443749f1a9ab0e472e32f6b4a3df6913d557c83f12a9#npm:0.6.5"],\
             ["@types/babel__core", null],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "packagePeers": [\
             "@babel/core",\
@@ -11254,7 +11254,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["postcss-modules-scope", "virtual:baf2191549c158a9e2cf1ce5367355e4b831ab8d20154f5a7df31552ed4d837345d39bd2aefbaf08e6e3edeab2a31ca373cd097292495b44a24a0c12aebd963c#npm:3.2.0"],\
             ["postcss-modules-values", "virtual:baf2191549c158a9e2cf1ce5367355e4b831ab8d20154f5a7df31552ed4d837345d39bd2aefbaf08e6e3edeab2a31ca373cd097292495b44a24a0c12aebd963c#npm:4.0.0"],\
             ["postcss-value-parser", "npm:4.2.0"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["webpack", "virtual:77948880c5459fc19e379dc962f0946c2ffbdc0243a0ce3224c42463c8595c80e9c9b56323e9c94666f7ef50a0b36def60ba9e86a8975b6daebce5fb5c3e0c50#npm:5.101.3"]\
           ],\
           "packagePeers": [\
@@ -11784,7 +11784,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["proper-lockfile", "npm:3.2.0"],\
             ["resolve-from", "npm:5.0.0"],\
             ["sanitize-filename", "npm:1.6.3"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["serialize-error", "npm:8.1.0"],\
             ["shell-quote", "npm:1.8.3"],\
             ["signal-exit", "npm:3.0.7"],\
@@ -11831,7 +11831,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/diagnostic-channel-npm-1.1.1-fcb6c82af0-89a3492aa4.zip/node_modules/diagnostic-channel/",\
           "packageDependencies": [\
             ["diagnostic-channel", "npm:1.1.1"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -12097,7 +12097,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@one-ini/wasm", "npm:0.1.1"],\
             ["commander", "npm:10.0.1"],\
             ["minimatch", "npm:9.0.1"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -12778,7 +12778,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["object.fromentries", "npm:2.0.8"],\
             ["object.groupby", "npm:1.0.3"],\
             ["object.values", "npm:1.2.1"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["string.prototype.trimend", "npm:1.0.9"],\
             ["tsconfig-paths", "npm:3.15.0"]\
           ],\
@@ -15632,7 +15632,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/parser", "npm:7.22.10"],\
             ["@istanbuljs/schema", "npm:0.1.3"],\
             ["istanbul-lib-coverage", "npm:3.2.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }],\
@@ -15644,7 +15644,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/parser", "npm:7.22.10"],\
             ["@istanbuljs/schema", "npm:0.1.3"],\
             ["istanbul-lib-coverage", "npm:3.2.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -16299,7 +16299,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["jest-util", "npm:29.7.0"],\
             ["natural-compare", "npm:1.4.0"],\
             ["pretty-format", "npm:29.7.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -16717,7 +16717,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["lodash.isstring", "npm:4.0.1"],\
             ["lodash.once", "npm:4.1.1"],\
             ["ms", "npm:2.1.3"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -17281,7 +17281,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["make-dir", "npm:2.1.0"],\
             ["pify", "npm:4.0.1"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }],\
@@ -17289,7 +17289,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/make-dir-npm-4.0.0-ec3cd921cc-bf0731a2dd.zip/node_modules/make-dir/",\
           "packageDependencies": [\
             ["make-dir", "npm:4.0.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -18311,7 +18311,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["nopt", "npm:6.0.0"],\
             ["npmlog", "npm:6.0.2"],\
             ["rimraf", "npm:3.0.2"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["tar", "npm:6.2.1"],\
             ["which", "npm:2.0.2"]\
           ],\
@@ -18376,7 +18376,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["ignore-by-default", "npm:1.0.1"],\
             ["minimatch", "npm:3.1.2"],\
             ["pstree.remy", "npm:1.1.8"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["simple-update-notifier", "npm:2.0.0"],\
             ["supports-color", "npm:5.5.0"],\
             ["touch", "npm:3.1.0"],\
@@ -18909,7 +18909,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["mustache", "npm:4.2.0"],\
             ["node.extend", "npm:2.0.3"],\
             ["puppeteer", "npm:22.7.1"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -20111,7 +20111,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["react-refresh", "npm:0.14.2"],\
             ["regenerator-runtime", "npm:0.13.11"],\
             ["scheduler", "npm:0.25.0"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["stacktrace-parser", "npm:0.1.11"],\
             ["whatwg-fetch", "npm:3.6.20"],\
             ["ws", "virtual:49d23d9495268deb039f09aff5dc6dca0c1d8f2f7751fccd6ab59cf2bf1c35b5daab38bedb93e51ad3340dc4f2eafdfb5631defdc30008ea4fa3f7024402825a#npm:6.2.3"],\
@@ -20876,10 +20876,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["semver", [\
-        ["npm:7.7.2", {\
-          "packageLocation": "./.yarn/cache/semver-npm-7.7.2-dfc3bc5ec9-dd94ba8f1c.zip/node_modules/semver/",\
+        ["npm:7.8.6", {\
+          "packageLocation": "./.yarn/cache/semver-npm-7.8.6-233581c96f-de2584488f.zip/node_modules/semver/",\
           "packageDependencies": [\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -21189,7 +21189,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/simple-update-notifier-npm-2.0.0-4d6e5dba61-9ba00d38ce.zip/node_modules/simple-update-notifier/",\
           "packageDependencies": [\
             ["simple-update-notifier", "npm:2.0.0"],\
-            ["semver", "npm:7.7.2"]\
+            ["semver", "npm:7.8.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -22504,7 +22504,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["json5", "npm:2.2.3"],\
             ["lodash.memoize", "npm:4.1.2"],\
             ["make-error", "npm:1.3.6"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["type-fest", "npm:4.41.0"],\
             ["typescript", "patch:typescript@npm%3A5.9.2#~builtin<compat/typescript>::version=5.9.2&hash=5786d5"],\
             ["yargs-parser", "npm:21.1.1"]\
@@ -22547,7 +22547,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["chalk", "npm:4.1.2"],\
             ["enhanced-resolve", "npm:5.15.0"],\
             ["micromatch", "npm:4.0.5"],\
-            ["semver", "npm:7.7.2"],\
+            ["semver", "npm:7.8.6"],\
             ["source-map", "npm:0.7.4"],\
             ["typescript", "patch:typescript@npm%3A5.9.2#~builtin<compat/typescript>::version=5.9.2&hash=5786d5"],\
             ["webpack", "virtual:77948880c5459fc19e379dc962f0946c2ffbdc0243a0ce3224c42463c8595c80e9c9b56323e9c94666f7ef50a0b36def60ba9e86a8975b6daebce5fb5c3e0c50#npm:5.101.3"]\
