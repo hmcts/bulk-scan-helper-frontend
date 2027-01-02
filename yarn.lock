@@ -2600,6 +2600,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@isaacs/nonrecursive-glob-match@npm:^1.1.15":
+  version: 1.1.15
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.15"
+  checksum: cb59b05dea10a5ee161a3af447f084032e5744468f2c59382fa4a936fbb1f4602dad26a9fd7f9a9e71af2f82a042e1db4eb8d4f20d8b1d3c023e438238579f3d
+  languageName: node
+  linkType: hard
+
 "@isaacs/ttlcache@npm:^1.4.1":
   version: 1.4.1
   resolution: "@isaacs/ttlcache@npm:1.4.1"
@@ -6326,6 +6333,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"balanced-match@npm:^4.0.2":
+  version: 4.0.4
+  resolution: "balanced-match@npm:4.0.4"
+  checksum: fb07bb66a0959c2843fc055838047e2a95ccebb837c519614afb067ebfdf2fa967ca8d712c35ced07f2cd26fc6f07964230b094891315ad74f11eba3d53178a0
+  languageName: node
+  linkType: hard
+
 "bare-events@npm:^2.0.0, bare-events@npm:^2.2.0":
   version: 2.2.0
   resolution: "bare-events@npm:2.2.0"
@@ -6489,6 +6503,15 @@ __metadata:
   dependencies:
     balanced-match: ^1.0.0
   checksum: a61e7cd2e8a8505e9f0036b3b6108ba5e926b4b55089eeb5550cd04a471fe216c96d4fe7e4c7f995c728c554ae20ddfc4244cad10aef255e72b62930afd233d1
+  languageName: node
+  linkType: hard
+
+"brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
+  dependencies:
+    balanced-match: ^4.0.2
+  checksum: f9422d82137ae52f7a53b6eee170d4d844350947726300ef042092a20226521aa704e810d17e2ee9fe8ccee763b8f7fead34f33ed7f1614106e920ab45f55805
   languageName: node
   linkType: hard
 
@@ -6671,7 +6694,7 @@ __metadata:
     eslint-plugin-jest: ^28.0.0
     express: ^4.18.2
     express-nunjucks: ^3.1.1
-    glob: ^10.3.3
+    glob: ^15.0.0
     govuk-frontend: 4.10.1
     helmet: ^7.0.0
     html-webpack-plugin: ^5.5.3
@@ -10314,7 +10337,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^10.0.0, glob@npm:^10.2.2, glob@npm:^10.3.3, glob@npm:^10.4.2, glob@npm:^10.4.5":
+"glob@npm:^10.0.0, glob@npm:^10.2.2, glob@npm:^10.4.2, glob@npm:^10.4.5":
   version: 10.4.5
   resolution: "glob@npm:10.4.5"
   dependencies:
@@ -10327,6 +10350,16 @@ __metadata:
   bin:
     glob: dist/esm/bin.mjs
   checksum: 0bc725de5e4862f9f387fd0f2b274baf16850dcd2714502ccf471ee401803997983e2c05590cb65f9675a3c6f2a58e7a53f9e365704108c6ad3cbf1d60934c4a
+  languageName: node
+  linkType: hard
+
+"glob@npm:^15.0.0":
+  version: 15.0.21
+  resolution: "glob@npm:15.0.21"
+  dependencies:
+    minimatch: ^11.0.33
+    path-scurry: ^4.1.8
+  checksum: 72936bc75b93f6ee22ec6c8fc7e6d5c5f7a39ea89bf4328cbc6f72349850c0dfdece88fa8f7b0732ee7b55a27720e310e1dc2d5426d2b89ffa7c256a03c14f37
   languageName: node
   linkType: hard
 
@@ -13711,6 +13744,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.33":
+  version: 11.0.33
+  resolution: "minimatch@npm:11.0.33"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": ^1.1.15
+    brace-expansion: ^5.1.6
+  checksum: 5ad360f011ce78cc817df83de8e9648227bce81985f4c1a28216936bcbd38a76436a190d770099c9d48229c092b65fae8d129ab1a9bd3edbd3451b91ca0981e5
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^5.0.1, minimatch@npm:^5.1.0":
   version: 5.1.6
   resolution: "minimatch@npm:5.1.6"
@@ -14900,6 +14943,13 @@ __metadata:
     lru-cache: ^11.0.0
     minipass: ^7.1.2
   checksum: 9953ce3857f7e0796b187a7066eede63864b7e1dfc14bf0484249801a5ab9afb90d9a58fc533ebb1b552d23767df8aa6a2c6c62caf3f8a65f6ce336a97bbb484
+  languageName: node
+  linkType: hard
+
+"path-scurry@npm:^4.1.8":
+  version: 4.1.8
+  resolution: "path-scurry@npm:4.1.8"
+  checksum: 02ca72a32586ec9ca6e4f6d938a75bfbb49c10207b7d9d648df1d34934f9ba16ba309e3d3181562cbdfac4d4e460ad35abe805da9b717efe4fffc1158661ba70
   languageName: node
   linkType: hard
 
